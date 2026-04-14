@@ -11,7 +11,7 @@ namespace Library
         }
         public override string ShowInfo()
         {
-            return ("|{Id}|{Name}|{Year}|{Author}|");
+            return $"|{Id}|{Name}|{Year}|{Author}|";
         }
     }
 }
